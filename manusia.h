@@ -13,4 +13,13 @@ public:
     string name;
     Jantung varJantung;
 
-    
+    //membuat contructor dan destructor class manusia
+    Manusia(string pName) : name(pName) {
+        cout << name << "Hidup" << endl;
+    }
+    ~Manusia() {
+        cout << name << "Mati" << endl;
+    }
+};
+
+#endif //MANUSIA_H
