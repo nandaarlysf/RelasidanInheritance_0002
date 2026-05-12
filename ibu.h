@@ -27,3 +27,18 @@ public:
     void cetakAnak();
 };
 
+//pendefinisian prosedur . prosedur pada class ibu diluar class
+void Ibu::tambahAnak(Anak* pAnak) {
+    daftar_anak.push_back(pAnak);
+}
+
+void Ibu::cetakAnak() {
+    cout << "Daftar anak dari ibu \"" << this->nama << "\":\n";
+    for (auto& a : daftar_anak) 
+    {
+        cout << a->nama << "\n";
+    }
+    cout <<endl;
+}
+
+#endif
