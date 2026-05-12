@@ -48,3 +48,16 @@ public:
 
 };
 
+int main()
+{
+
+    //deklarasi dan pemberian nilai untuk variabel object siswa1
+    pelajar siswa1("Asroni", "SMAN 1 Bantul");
+    //pemanggilan function perkenalan dari class pelajar
+    cout << siswa1.perkenalan();
+    //pemanggilan function warisan dari class orang kepada class object
+    cout << "Hasil =" << siswa1.jumlah(10, 90) << endl;
+
+    return 0;
+
+}
